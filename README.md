@@ -24,20 +24,23 @@ for the exact rules.
 
 ## Quick start
 
+Dependencies are managed with [uv](https://docs.astral.sh/uv/) and pinned in `uv.lock`.
+
 ```bash
-python -m venv .venv && source .venv/Scripts/activate   # or .venv/bin/activate
-pip install -e ".[dev]"
-cp .env.example .env        # set MISTRAL_API_KEY (free key from console.mistral.ai)
+uv sync --extra dev          # create .venv from the lockfile (reproducible)
+cp .env.example .env         # set MISTRAL_API_KEY (free key from console.mistral.ai)
 
 # 1) start the schema-faithful mock Foundry server
-uvicorn mock_server.app:app --port 8000
+uv run uvicorn mock_server.app:app --port 8000
 
 # 2) review an experiment (deterministic; no LLM needed)
-python -m adaptyv_review_agent review --experiment-id d1723842-4efe-4330-906c-94fa2500f9aa
+uv run python -m adaptyv_review_agent review --experiment-id d1723842-4efe-4330-906c-94fa2500f9aa
 
 # or a free-text ask (agent picks the experiment, then narrates via Mistral):
-python -m adaptyv_review_agent review --query "review this week's affinity experiments"
+uv run python -m adaptyv_review_agent review --query "review this week's affinity experiments"
 ```
+
+(Plain `pip install -e ".[dev]"` also works if you prefer not to use uv.)
 
 Reports land in `reports/<experiment-id>.md`. Point `ADAPTYV_BASE_URL` /
 `ADAPTYV_API_TOKEN` at the real API to run against production — no code changes.
@@ -61,9 +64,9 @@ the `experiment-reviewer` agent, and the Adaptyv context instruction into
 ## Tests & evals
 
 ```bash
-pytest                       # deterministic tests + heuristic evals (no network/LLM)
-python -m evals.run_evals    # pass/fail table of the anomaly-heuristic cases
-pytest -m llm                # full agent + Mistral API + mock (opt-in, needs a key)
+uv run pytest                    # deterministic tests + heuristic evals (no network/LLM)
+uv run python -m evals.run_evals # pass/fail table of the anomaly-heuristic cases
+uv run pytest -m llm             # full agent + Mistral API + mock (opt-in, needs a key)
 ```
 
 ## LLM

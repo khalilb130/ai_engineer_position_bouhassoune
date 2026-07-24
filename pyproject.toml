@@ -23,6 +23,7 @@ dev = [
     "uvicorn>=0.29",
     "openapi-core>=0.19",
     "respx>=0.20",
+    "apm-cli>=0.26",
 ]
 
 [project.scripts]
