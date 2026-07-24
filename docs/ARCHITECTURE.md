@@ -37,6 +37,62 @@ The split is deliberate: **anomaly detection is deterministic**, so the evals in
 `evals/test_analysis_heuristics.py` assert exact rule firing with zero LLM
 flakiness. That's what makes "evals catch regressions automatically" concrete.
 
+## Sequence diagram
+
+End-to-end flow of `python -m adaptyv_review_agent review`. Stage 1 (dashed box)
+only runs in `--query` mode; `--experiment-id` skips straight to stage 2.
+
+```mermaid
+sequenceDiagram
+    actor User
+    participant CLI as cli.py
+    participant Agent as agent.py<br/>(Agent Framework)
+    participant Mistral as Mistral API
+    participant Tools as tools.py
+    participant Client as client.py<br/>(AdaptyvClient)
+    participant API as Foundry API<br/>(mock or real)
+    participant Analysis as analysis.py<br/>(deterministic)
+    participant Report as report.py
+
+    User->>CLI: review --query "..."  (or --experiment-id)
+    CLI->>CLI: setup_observability()
+
+    rect rgb(238, 244, 255)
+    note over CLI,API: Stage 1 — agentic retrieval (only in --query mode)
+    CLI->>Agent: _resolve_experiment_id(query)
+    Agent->>Mistral: run(prompt, tools=[...])
+    Mistral-->>Agent: tool call: list_experiments / get_experiment_results
+    Agent->>Tools: invoke tool
+    Tools->>Client: list_experiments(...)
+    Client->>API: GET /api/v1/experiments (Bearer token)
+    API-->>Client: {items, total, count, offset}
+    Client-->>Tools: JSON
+    Tools-->>Agent: JSON
+    Agent->>Mistral: continue with tool result
+    Mistral-->>Agent: experiment UUID
+    Agent-->>CLI: experiment_id
+    end
+
+    note over CLI,Analysis: Stage 2 — deterministic analysis (zero LLM)
+    CLI->>Client: get_experiment_results(experiment_id)
+    Client->>API: GET /api/v1/experiments/{id}/results
+    API-->>Client: result records ({summary: [ResultSummary]})
+    Client-->>CLI: page
+    CLI->>Analysis: flatten_result_summaries() then analyze_results()
+    Analysis-->>CLI: Finding[] (each with exact evidence)
+
+    opt Stage 3 — narration (only if MISTRAL_API_KEY set)
+    CLI->>Agent: _narrate(findings)
+    Agent->>Mistral: run("summarize these findings, invent no numbers")
+    Mistral-->>Agent: prose summary
+    Agent-->>CLI: narrative
+    end
+
+    CLI->>Report: render_report(findings, narrative)
+    Report-->>CLI: markdown
+    CLI->>User: reports/<experiment-id>.md + console output
+```
+
 ## Components
 
 | File | Responsibility |
