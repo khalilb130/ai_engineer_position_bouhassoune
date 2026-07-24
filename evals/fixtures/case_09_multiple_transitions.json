@@ -1,0 +1,12 @@
+[
+  {
+    "result_type": "thermostability",
+    "sequence_id": "bcda0589-b4b1-474b-a923-c63734f3fa87",
+    "sequence_name": "nb-multitransition",
+    "sequence": null,
+    "bli_result_id": null,
+    "tm": 66.0,
+    "onset_pts_for_ratio": [40.0, 60.0],
+    "inflection_pts_for_ratio": [45.0, 66.0]
+  }
+]

@@ -1,0 +1,24 @@
+name: ai_engineer_position_bouhassoune
+version: 0.1.0
+description: >-
+  Agentic review of Adaptyv Foundry experiment results (affinity + thermostability):
+  fetches results via the Foundry API, flags anomalies against documented heuristics,
+  and produces a markdown review report. Ships as installable Claude Code / Copilot
+  skills plus a standalone Microsoft Agent Framework agent running on Mistral AI's
+  free "La Plateforme" API (OpenAI-compatible, tool-calling capable).
+author: Khalil Bouhassoune
+license: MIT
+# Which agent platforms a consumer's `apm install` will materialize primitives into.
+targets:
+- claude
+- copilot
+dependencies:
+  apm: []
+  # Deliberately empty for v0.1.0. Once Adaptyv sandbox credentials arrive, wire
+  # in the real Foundry MCP server here — see docs/ARCHITECTURE.md for the
+  # ready-to-paste block. Left out so `apm install` never blocks a reviewer who
+  # doesn't yet have those credentials.
+  mcp: []
+includes: auto
+scripts:
+  review: "python -m adaptyv_review_agent review"

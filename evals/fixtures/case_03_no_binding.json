@@ -1,0 +1,18 @@
+[
+  {
+    "result_type": "affinity",
+    "sequence": {"name": "mAb-nobind", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAW", "control": false},
+    "kd_units": "M",
+    "binding_strength": "none",
+    "binding": "false",
+    "fit_quality": null,
+    "positive_control": false,
+    "performance": {"Positive Control": null},
+    "expression": "low",
+    "kd_app": null,
+    "kd_mean": null,
+    "kd_log_std": null,
+    "place": null,
+    "replicates": [{"replicate": 1, "binding": "false", "binding_strength": "none", "fit_quality": null, "kd": null}]
+  }
+]

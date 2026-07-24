@@ -1,0 +1,18 @@
+[
+  {
+    "result_type": "affinity",
+    "sequence": {"name": "mAb-worse", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAX", "control": false},
+    "kd_units": "M",
+    "binding_strength": "medium",
+    "binding": "true",
+    "fit_quality": "good",
+    "positive_control": false,
+    "performance": {"Positive Control": "worse"},
+    "expression": "high",
+    "kd_app": {"value": 3.0e-8, "ci_low": 2.5e-8, "ci_high": 3.5e-8},
+    "kd_mean": 3.0e-8,
+    "kd_log_std": 0.2,
+    "place": 8,
+    "replicates": [{"replicate": 1, "binding": "true", "binding_strength": "medium", "fit_quality": "good", "kd": 3.0e-8}]
+  }
+]

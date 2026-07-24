@@ -1,0 +1,18 @@
+[
+  {
+    "result_type": "affinity",
+    "sequence": {"name": "mAb-widekd", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAV", "control": false},
+    "kd_units": "M",
+    "binding_strength": "medium",
+    "binding": "true",
+    "fit_quality": "good",
+    "positive_control": false,
+    "performance": {"Positive Control": "better"},
+    "expression": "high",
+    "kd_app": {"value": 5.0e-8, "ci_low": 1.0e-8, "ci_high": 2.0e-7},
+    "kd_mean": 5.0e-8,
+    "kd_log_std": 0.3,
+    "place": 6,
+    "replicates": [{"replicate": 1, "binding": "true", "binding_strength": "medium", "fit_quality": "good", "kd": 5.0e-8}]
+  }
+]

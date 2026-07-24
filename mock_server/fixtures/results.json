@@ -1,0 +1,169 @@
+{
+  "d1723842-4efe-4330-906c-94fa2500f9aa": [
+    {
+      "id": "ef4f6ad1-fc96-464b-ac9f-97c8997eb6a2",
+      "title": "Affinity (BLI) results",
+      "experiment_id": "d1723842-4efe-4330-906c-94fa2500f9aa",
+      "result_type": "affinity",
+      "created_at": "2026-06-20T12:00:00Z",
+      "data_package_url": null,
+      "metadata": {},
+      "summary": [
+        {
+          "result_type": "affinity",
+          "sequence": {"name": "mAb-strong-01", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAS", "control": false},
+          "kd_units": "M",
+          "binding_strength": "strong",
+          "binding": "true",
+          "fit_quality": "good",
+          "positive_control": false,
+          "performance": {"Positive Control": "better"},
+          "expression": "high",
+          "kd_app": {"value": 1.2e-9, "ci_low": 1.0e-9, "ci_high": 1.4e-9},
+          "kd_mean": 1.2e-9,
+          "kd_log_std": 0.15,
+          "place": 1,
+          "replicates": [
+            {"replicate": 1, "binding": "true", "binding_strength": "strong", "fit_quality": "good", "kd": 1.1e-9},
+            {"replicate": 2, "binding": "true", "binding_strength": "strong", "fit_quality": "good", "kd": 1.3e-9}
+          ]
+        },
+        {
+          "result_type": "affinity",
+          "sequence": {"name": "mAb-weak-02", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAT", "control": false},
+          "kd_units": "M",
+          "binding_strength": "weak",
+          "binding": "true",
+          "fit_quality": "medium",
+          "positive_control": false,
+          "performance": {"Positive Control": "worse"},
+          "expression": "medium",
+          "kd_app": {"value": 8.5e-7, "ci_low": 6.0e-7, "ci_high": 1.1e-6},
+          "kd_mean": 8.5e-7,
+          "kd_log_std": 0.4,
+          "place": 12,
+          "replicates": [
+            {"replicate": 1, "binding": "true", "binding_strength": "weak", "fit_quality": "medium", "kd": 8.5e-7}
+          ]
+        },
+        {
+          "result_type": "affinity",
+          "sequence": {"name": "mAb-poorfit-03", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAY", "control": false},
+          "kd_units": "M",
+          "binding_strength": "medium",
+          "binding": "true",
+          "fit_quality": "poor",
+          "positive_control": false,
+          "performance": {"Positive Control": "better"},
+          "expression": "medium",
+          "kd_app": {"value": 4.0e-8, "ci_low": 2.0e-8, "ci_high": 6.0e-8},
+          "kd_mean": 4.0e-8,
+          "kd_log_std": 0.6,
+          "place": 5,
+          "replicates": [
+            {"replicate": 1, "binding": "true", "binding_strength": "medium", "fit_quality": "poor", "kd": 4.0e-8}
+          ]
+        },
+        {
+          "result_type": "affinity",
+          "sequence": {"name": "mAb-widekd-04", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAV", "control": false},
+          "kd_units": "M",
+          "binding_strength": "medium",
+          "binding": "true",
+          "fit_quality": "good",
+          "positive_control": false,
+          "performance": {"Positive Control": "better"},
+          "expression": "high",
+          "kd_app": {"value": 5.0e-8, "ci_low": 1.0e-8, "ci_high": 2.0e-7},
+          "kd_mean": 5.0e-8,
+          "kd_log_std": 0.3,
+          "place": 6,
+          "replicates": [
+            {"replicate": 1, "binding": "true", "binding_strength": "medium", "fit_quality": "good", "kd": 5.0e-8}
+          ]
+        },
+        {
+          "result_type": "affinity",
+          "sequence": {"name": "mAb-nobind-05", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAW", "control": false},
+          "kd_units": "M",
+          "binding_strength": "none",
+          "binding": "false",
+          "fit_quality": null,
+          "positive_control": false,
+          "performance": {"Positive Control": null},
+          "expression": "low",
+          "kd_app": null,
+          "kd_mean": null,
+          "kd_log_std": null,
+          "place": null,
+          "replicates": [
+            {"replicate": 1, "binding": "false", "binding_strength": "none", "fit_quality": null, "kd": null}
+          ]
+        }
+      ]
+    }
+  ],
+  "71a095e2-befb-4df9-86c3-baa5bb3d36e0": [
+    {
+      "id": "1727ad91-17d9-451a-83ba-73ecd2c7c271",
+      "title": "Thermostability (nanoDSF) results",
+      "experiment_id": "71a095e2-befb-4df9-86c3-baa5bb3d36e0",
+      "result_type": "thermostability",
+      "created_at": "2026-06-22T12:00:00Z",
+      "data_package_url": null,
+      "metadata": {},
+      "summary": [
+        {
+          "result_type": "thermostability",
+          "sequence_id": "1727ad91-17d9-451a-83ba-73ecd2c7c271",
+          "sequence_name": "nb-normal-01",
+          "sequence": null,
+          "bli_result_id": null,
+          "tm": 68.4,
+          "onset_pts_for_ratio": [62.1],
+          "inflection_pts_for_ratio": [68.4]
+        },
+        {
+          "result_type": "thermostability",
+          "sequence_id": "0ecd842b-3a68-4a3b-a271-f269475d984c",
+          "sequence_name": "nb-lowtm-02",
+          "sequence": null,
+          "bli_result_id": null,
+          "tm": 41.0,
+          "onset_pts_for_ratio": [35.0],
+          "inflection_pts_for_ratio": [41.0]
+        },
+        {
+          "result_type": "thermostability",
+          "sequence_id": "9d1bed23-03a1-454d-baf9-98bf6f9e0c25",
+          "sequence_name": "nb-borderline-03",
+          "sequence": null,
+          "bli_result_id": null,
+          "tm": 58.0,
+          "onset_pts_for_ratio": [52.0],
+          "inflection_pts_for_ratio": [58.0]
+        },
+        {
+          "result_type": "thermostability",
+          "sequence_id": "bcda0589-b4b1-474b-a923-c63734f3fa87",
+          "sequence_name": "nb-multitransition-04",
+          "sequence": null,
+          "bli_result_id": null,
+          "tm": 66.0,
+          "onset_pts_for_ratio": [40.0, 60.0],
+          "inflection_pts_for_ratio": [45.0, 66.0]
+        },
+        {
+          "result_type": "thermostability",
+          "sequence_id": "44461494-325c-4fcb-810f-3a09f4909a19",
+          "sequence_name": "nb-missingtm-05",
+          "sequence": null,
+          "bli_result_id": null,
+          "tm": null,
+          "onset_pts_for_ratio": [],
+          "inflection_pts_for_ratio": []
+        }
+      ]
+    }
+  ]
+}

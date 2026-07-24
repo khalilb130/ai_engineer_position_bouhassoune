@@ -1,0 +1,18 @@
+[
+  {
+    "result_type": "affinity",
+    "sequence": {"name": "mAb-weak", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAT", "control": false},
+    "kd_units": "M",
+    "binding_strength": "weak",
+    "binding": "true",
+    "fit_quality": "medium",
+    "positive_control": false,
+    "performance": {"Positive Control": null},
+    "expression": "medium",
+    "kd_app": {"value": 8.5e-7, "ci_low": 6.0e-7, "ci_high": 1.1e-6},
+    "kd_mean": 8.5e-7,
+    "kd_log_std": 0.4,
+    "place": 12,
+    "replicates": [{"replicate": 1, "binding": "true", "binding_strength": "weak", "fit_quality": "medium", "kd": 8.5e-7}]
+  }
+]

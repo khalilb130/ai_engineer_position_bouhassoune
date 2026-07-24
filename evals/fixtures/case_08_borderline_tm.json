@@ -1,0 +1,22 @@
+[
+  {
+    "result_type": "thermostability",
+    "sequence_id": "1727ad91-17d9-451a-83ba-73ecd2c7c271",
+    "sequence_name": "nb-normal",
+    "sequence": null,
+    "bli_result_id": null,
+    "tm": 68.0,
+    "onset_pts_for_ratio": [62.0],
+    "inflection_pts_for_ratio": [68.0]
+  },
+  {
+    "result_type": "thermostability",
+    "sequence_id": "9d1bed23-03a1-454d-baf9-98bf6f9e0c25",
+    "sequence_name": "nb-borderline",
+    "sequence": null,
+    "bli_result_id": null,
+    "tm": 55.0,
+    "onset_pts_for_ratio": [49.0],
+    "inflection_pts_for_ratio": [55.0]
+  }
+]

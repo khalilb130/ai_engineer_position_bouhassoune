@@ -1,0 +1,18 @@
+[
+  {
+    "result_type": "affinity",
+    "sequence": {"name": "mAb-clean", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAS", "control": false},
+    "kd_units": "M",
+    "binding_strength": "strong",
+    "binding": "true",
+    "fit_quality": "good",
+    "positive_control": false,
+    "performance": {"Positive Control": "better"},
+    "expression": "high",
+    "kd_app": {"value": 1.2e-9, "ci_low": 1.0e-9, "ci_high": 1.4e-9},
+    "kd_mean": 1.2e-9,
+    "kd_log_std": 0.15,
+    "place": 1,
+    "replicates": [{"replicate": 1, "binding": "true", "binding_strength": "strong", "fit_quality": "good", "kd": 1.2e-9}]
+  }
+]

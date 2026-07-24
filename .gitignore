@@ -1,3 +1,23 @@
 AI_engineer_position.md
 mail_response.md
 draft_email_sandbox_request.md
+
+# Dev tooling (not shipped to Adaptyv)
+vault/
+graphify-out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Project runtime output
+reports/
+.env
+
+# apm authoring cache (compiled output IS committed, this is scratch state)
+apm_modules/
+

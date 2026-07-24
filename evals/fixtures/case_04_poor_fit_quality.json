@@ -1,0 +1,18 @@
+[
+  {
+    "result_type": "affinity",
+    "sequence": {"name": "mAb-poorfit", "aa_string": "EVQLVESGGGLVQPGGSLRLSCAAU", "control": false},
+    "kd_units": "M",
+    "binding_strength": "medium",
+    "binding": "true",
+    "fit_quality": "poor",
+    "positive_control": false,
+    "performance": {"Positive Control": "better"},
+    "expression": "medium",
+    "kd_app": {"value": 4.0e-8, "ci_low": 3.5e-8, "ci_high": 4.5e-8},
+    "kd_mean": 4.0e-8,
+    "kd_log_std": 0.3,
+    "place": 5,
+    "replicates": [{"replicate": 1, "binding": "true", "binding_strength": "medium", "fit_quality": "poor", "kd": 4.0e-8}]
+  }
+]
