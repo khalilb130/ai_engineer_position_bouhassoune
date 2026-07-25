@@ -21,9 +21,8 @@ Rules:
 
 
 def build_agent(settings: Settings) -> Agent:
-    # OpenAIChatCompletionClient (not OpenAIChatClient) — the latter uses OpenAI's
-    # Responses API, which Mistral's endpoint doesn't implement (404). This one
-    # talks /v1/chat/completions, which Mistral is compatible with.
+    # ChatCompletion client, not OpenAIChatClient (which uses OpenAI's Responses
+    # API — Mistral only serves /v1/chat/completions).
     client = OpenAIChatCompletionClient(
         base_url=settings.mistral_base_url,
         api_key=settings.mistral_api_key,

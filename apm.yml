@@ -8,16 +8,13 @@ description: >-
   free "La Plateforme" API (OpenAI-compatible, tool-calling capable).
 author: Khalil Bouhassoune
 license: MIT
-# Which agent platforms a consumer's `apm install` will materialize primitives into.
 targets:
 - claude
 - copilot
 dependencies:
   apm: []
-  # Deliberately empty for v0.1.0. Once Adaptyv sandbox credentials arrive, wire
-  # in the real Foundry MCP server here — see docs/ARCHITECTURE.md for the
-  # ready-to-paste block. Left out so `apm install` never blocks a reviewer who
-  # doesn't yet have those credentials.
+  # Empty for v0.1.0; wire the real Foundry MCP server here once sandbox
+  # credentials arrive — see docs/ARCHITECTURE.md for the ready-to-paste block.
   mcp: []
 includes: auto
 scripts:

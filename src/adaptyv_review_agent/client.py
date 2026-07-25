@@ -16,8 +16,7 @@ class AdaptyvClient:
     """
 
     def __init__(self, settings: Settings, *, http_client: httpx.Client | None = None) -> None:
-        # ``http_client`` lets tests inject a Starlette TestClient (a sync httpx
-        # client wired to the ASGI mock app); production builds a plain client.
+        # http_client lets tests inject a Starlette TestClient over the ASGI mock.
         self._client = http_client or httpx.Client(
             base_url=settings.adaptyv_base_url,
             headers={"Authorization": f"Bearer {settings.adaptyv_api_token}"},
