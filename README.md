@@ -18,8 +18,7 @@ Given a natural-language ask (or a specific experiment id), the agent:
 3. **narrates** the structured findings into a short report, constrained to never
    invent numbers not present in the evidence.
 
-See [`docs/DEMO.md`](docs/DEMO.md) for a reproducible end-to-end walkthrough,
-[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the three-stage design and
+See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the three-stage design and
 [`.apm/skills/experiment-result-review/references/anomaly-heuristics.md`](.apm/skills/experiment-result-review/references/anomaly-heuristics.md)
 for the exact rules.
 
