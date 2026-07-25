@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from agent_framework import Agent
-from agent_framework.openai import OpenAIChatClient
+from agent_framework.openai import OpenAIChatCompletionClient
 
 from .config import Settings
 from .tools import ALL_TOOLS
@@ -21,10 +21,13 @@ Rules:
 
 
 def build_agent(settings: Settings) -> Agent:
-    client = OpenAIChatClient(
+    # OpenAIChatCompletionClient (not OpenAIChatClient) — the latter uses OpenAI's
+    # Responses API, which Mistral's endpoint doesn't implement (404). This one
+    # talks /v1/chat/completions, which Mistral is compatible with.
+    client = OpenAIChatCompletionClient(
         base_url=settings.mistral_base_url,
         api_key=settings.mistral_api_key,
-        model_id=settings.mistral_model,
+        model=settings.mistral_model,
     )
     return Agent(
         client=client,

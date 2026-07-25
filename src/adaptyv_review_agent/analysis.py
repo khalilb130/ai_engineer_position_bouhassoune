@@ -185,7 +185,6 @@ def analyze_thermostability_result(
                 evidence={"inflection_pts_for_ratio": inflection_pts},
             )
         )
-
     return findings
 
 
